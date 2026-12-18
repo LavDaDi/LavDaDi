@@ -1,32 +1,27 @@
-<img src="headder.png" alt="banner">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/vision-banner.png">
+  <img src="./assets/vision-banner.gif" width="1200" height="378" alt="Daniil Lavrov · ML Engineer · Computer Vision. An ASCII street scene with object-detection boxes around a person and a car.">
+</picture>
 
-<div id="badges" align="center">
-  <a href="https://vk.com/tot_malysh">
-    <img src="https://img.shields.io/badge/Vkontakte-blue?logo=VK&logoColor=white&style=for-the-badge"/>
-  </a>
-  <a href="https://t.me/Lavdadi">
-    <img src="https://img.shields.io/badge/Telegram-blue?style=for-the-badge&logo=telegram&logoColor=white" alt="Twitter Badge"/>
-  </a>
-</div>
+## About · `whoami`
 
-<div id="viers" align="right">
-  <img src="https://komarev.com/ghpvc/?username=LavDaDi&style=flat-circle&color=red" alt=""/>
-</div>
+I’m **Daniil Lavrov**, an ML engineer working on object detection and document OCR. I build systems that take images and scanned documents from raw input to usable results.
 
----
+I study software engineering at Southern Federal University and designed and taught a hands-on computer vision course for **30+ students** at ProIT. [Telegram · @Lavdadi](https://t.me/Lavdadi)
 
-## :man_technologist: About Me :
-- I am a Junior ML Engineer <img src="https://user-images.githubusercontent.com/74038190/212284145-bf2c01a8-c448-4f1a-b911-996024c84606.gif" width="26"> from Russia.
-- Winner of Cyber Garden 2025 hackathon (1st place out of 70 teams)
-- Built end-to-end AI projects: object detection with YOLOv8, ETL-pipelines with OCR, and full-stack services
-- In my free time I study Computer Vision and frontend (React + TypeScript)
+## Stack · `cat stack.txt`
 
+- **ML & computer vision** · Python, PyTorch, YOLOv8, OpenCV, NumPy, MediaPipe, TensorFlow, Keras, OCR
+- **Backend & data** · FastAPI, Flask, SQL, PostgreSQL
+- **Web & mobile** · TypeScript, JavaScript, Next.js, React, React Native, Kotlin Multiplatform
+- **Also use** · C++, Git
 
----
+## Hackathon · `cat awards.txt`
 
-### :fire: My Stats :
+**Cyber Garden 2025 · 1st place in the Center-invest Bank challenge.** Our team, Chelaran, built a personal finance assistant for transaction categorization and budget forecasting. I built the transaction classifier and worked on the forecasting module. [Official results](https://sfedu.ru/press-center/news/79238)
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=LavDaDi&theme=dark&border_radius=10)](https://git.io/streak-stats)
+## Selected projects · `ls projects/`
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=LavDaDi&layout=compact&theme=vision-friendly-dark)](https://github.com/anuraghazra/github-readme-stats)
-
+- **Obscura.** Built the YOLOv8 detector and OpenCV pipeline that blur faces, vehicles, and license plates in images and video. Developed the Next.js interface for uploading files and configuring blur.
+- **PDF → Excel.** Built an OpenCV and OCR pipeline to extract tables from scans and phone photos. It achieved **85–90% extraction accuracy** on noisy documents and cut manual data entry time by **70%**.
+- **Personal finance assistant.** Combined TF-IDF and numeric features in a Random Forest classifier that reached **0.91 accuracy** and **0.88 F1**. Added a feedback loop so user corrections could refine the model.
